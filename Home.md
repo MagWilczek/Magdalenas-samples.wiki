@@ -1,3 +1,9 @@
+# Table of Contents
+
+1. [Table](#Table)
+2. [Email](#Email)
+3. [Picture](#Picture)
+
 # Table
 
 | No. | Description | Comments | 
@@ -14,12 +20,5 @@
 # Picture
 
 # Text
-
-#### Table of Contents
-
-Table of Contents
-1. [Table](#Table)
-2. [Email](#Email)
-3. [Picture](#Picture)
 
 Welcome to the Magdalenas-samples wiki!
