@@ -1,11 +1,13 @@
-# Heading 1
+# Table
 
 | col1 | col2 | col3 
 ---|---|---
 | text 1 | text 2 | text 3|
 
 
-## Heading 2
+## Email
+
+[Send me an email](mailto:magdalena.b.wilczek@gmail.com)
 
 ### Heading 3
 
