@@ -21,6 +21,12 @@
 
 ![Image of shells](https://github.com/MagWilczek/Magdalenas-samples/blob/2c396e90eca8cfd983050fbe0f752e4b9afb5bcd/shells_small.jpg)
 
-# Text
+# Video 
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=URjg-IgQogY">
+<img src="https://img.youtube.com/vi/URjg-IgQogY/0.jpg" style="width:100%;>
+</a>
+</div>
 
 Welcome to the Magdalenas-samples wiki!
