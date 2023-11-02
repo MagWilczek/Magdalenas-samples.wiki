@@ -19,7 +19,7 @@
 
 # Picture
 
-https://github.com/MagWilczek/Magdalenas-samples/blob/2c396e90eca8cfd983050fbe0f752e4b9afb5bcd/shells_small.jpg
+[Image of shells](https://github.com/MagWilczek/Magdalenas-samples/blob/2c396e90eca8cfd983050fbe0f752e4b9afb5bcd/shells_small.jpg)
 
 # Text
 
