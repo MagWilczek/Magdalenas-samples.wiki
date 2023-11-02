@@ -9,8 +9,12 @@
 
 [Send me an email](mailto:magdalena.b.wilczek@gmail.com)
 
-### Heading 3
+### Picture
 
+#### Table of Contents
 
+#Table of Contents
+1. [Chapter one](#Table)
+2. [Chapter two](#Email)
 
 Welcome to the Magdalenas-samples wiki!
