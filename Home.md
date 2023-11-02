@@ -19,6 +19,8 @@
 
 # Picture
 
+https://github.com/MagWilczek/Magdalenas-samples.git
+
 # Text
 
 Welcome to the Magdalenas-samples wiki!
