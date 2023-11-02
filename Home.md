@@ -1,8 +1,10 @@
 # Table
 
-| col1 | col2 | col3 
+| No. | Description | Comments | 
 ---|---|---
-| text 1 | text 2 | text 3|
+| 1 | This is the first row of my Table | It looks good |
+| 2 | This is the second row of my Table | It looks good |
+| 3 | This is the third row of my Table | It looks good |
 
 
 # Email
